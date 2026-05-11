@@ -1,0 +1,1262 @@
+{
+  "loginAttempts": [
+    {
+      "id": 1777519136041.2317,
+      "timestamp": "2026-04-30T03:18:56.041Z",
+      "email": "hgfdctrx@gmail.com",
+      "botProbability": 75,
+      "status": "LIKELY_BOT",
+      "action": "BLOCK_LOGIN",
+      "responseTime": 9087,
+      "confidence": 75,
+      "features": {
+        "totalDistance": 1844.9425670764813,
+        "averageSpeed": 389.51993913602456,
+        "maxSpeed": 1554.5904099537854,
+        "speedVariance": 225919.0449586923,
+        "movementIrregularity": 0.918026064809135,
+        "curvatureScore": 0.918026064809135,
+        "accelerationPattern": 48603452.36845758,
+        "movementPauses": 7,
+        "averagePauseDuration": 978.2857142857143,
+        "movementConsistency": 0,
+        "directionChanges": 4,
+        "sharpTurns": 3,
+        "typingSpeed": 66.98712978756396,
+        "averageKeyDelay": 257.96,
+        "keyDelayVariance": 145111.3184,
+        "typingConsistency": 0,
+        "hesitationScore": 0.04,
+        "backspaceFrequency": 0.07692307692307693,
+        "perfectTimingScore": 0.16,
+        "typingRhythmRegularity": 0.16,
+        "correctionRate": 0.07692307692307693,
+        "typingSmoothness": 0,
+        "sessionDuration": 7465,
+        "activityDistribution": {
+          "mouseRatio": 0.23880597014925373,
+          "typingRatio": 0.7611940298507462
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.27219739351908645,
+        "humanBehaviorScore": 0.7278026064809135,
+        "loginHour": 8,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.600002235066203,
+        "pathComplexity": 1,
+        "movementEntropy": 0.7776381879931327,
+        "typingEntropy": 0.45134172765726643,
+        "keyPressPattern": 0.2806776693333334,
+        "typingFluency": 0.6725,
+        "extractedAt": 1777519136041
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 0,
+          "triggeredRules": [],
+          "totalRules": 0,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 66.98712978756396,
+      "mouseRandomness": 0.600002235066203,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0.07692307692307693,
+      "timeRiskScore": 0,
+      "loginHour": 8,
+      "averageKeyDelay": 257.96,
+      "movementConsistency": 0,
+      "perfectTimingScore": 0.16
+    },
+    {
+      "id": 1777519121165.199,
+      "timestamp": "2026-04-30T03:18:41.165Z",
+      "email": "vghvtct@gmail.com",
+      "botProbability": 20,
+      "status": "HUMAN",
+      "action": "ALLOW_LOGIN",
+      "responseTime": 11590,
+      "confidence": 85,
+      "features": {
+        "totalDistance": 2243.914565101468,
+        "averageSpeed": 398.106134957492,
+        "maxSpeed": 1812.0283419467091,
+        "speedVariance": 282558.60890767194,
+        "movementIrregularity": 1.0290343687572638,
+        "curvatureScore": 1.0290343687572638,
+        "accelerationPattern": 44196835.64864808,
+        "movementPauses": 8,
+        "averagePauseDuration": 1088.875,
+        "movementConsistency": 0,
+        "directionChanges": 5,
+        "sharpTurns": 3,
+        "typingSpeed": 41.37336589570464,
+        "averageKeyDelay": 290.0416666666667,
+        "keyDelayVariance": 114927.12326388889,
+        "typingConsistency": 0,
+        "hesitationScore": 0.08333333333333333,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0,
+        "typingRhythmRegularity": 0,
+        "correctionRate": 0,
+        "typingSmoothness": 0,
+        "sessionDuration": 9228,
+        "activityDistribution": {
+          "mouseRatio": 0.24615384615384617,
+          "typingRatio": 0.7538461538461538
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.1970965631242736,
+        "humanBehaviorScore": 0.8029034368757264,
+        "loginHour": 8,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.6000015374847558,
+        "pathComplexity": 1,
+        "movementEntropy": 0.7966326984880959,
+        "typingEntropy": 0.5563989427446567,
+        "keyPressPattern": 0.7125,
+        "typingFluency": 0.7076086956521739,
+        "extractedAt": 1777519121163
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.15,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 0
+          },
+          "scorePercentage": 12,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 4.800000000000001,
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 1,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 41.37336589570464,
+      "mouseRandomness": 0.6000015374847558,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 8,
+      "averageKeyDelay": 290.0416666666667,
+      "movementConsistency": 0,
+      "perfectTimingScore": 0
+    },
+    {
+      "id": 1777453648834.5193,
+      "timestamp": "2026-04-29T09:07:28.834Z",
+      "email": "xwdd2ef2e@gmail.com",
+      "botProbability": 15,
+      "status": "HUMAN",
+      "action": "ALLOW_LOGIN",
+      "responseTime": 9005,
+      "confidence": 85,
+      "features": {
+        "totalDistance": 1873.7676277354162,
+        "averageSpeed": 559.7955129593231,
+        "maxSpeed": 1482.2731144165073,
+        "speedVariance": 248786.02046194384,
+        "movementIrregularity": 1.0114512016222816,
+        "curvatureScore": 1.0114512016222816,
+        "accelerationPattern": 26926983.541778464,
+        "movementPauses": 6,
+        "averagePauseDuration": 1297.5,
+        "movementConsistency": 0.10898795796032723,
+        "directionChanges": 5,
+        "sharpTurns": 4,
+        "typingSpeed": 71.34468584850264,
+        "averageKeyDelay": 252.2962962962963,
+        "keyDelayVariance": 92744.06035665293,
+        "typingConsistency": 0,
+        "hesitationScore": 0.1111111111111111,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0.1111111111111111,
+        "typingRhythmRegularity": 0.1111111111111111,
+        "correctionRate": 0,
+        "typingSmoothness": 0,
+        "sessionDuration": 8200,
+        "activityDistribution": {
+          "mouseRatio": 0.19117647058823528,
+          "typingRatio": 0.8088235294117647
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.24329932428221626,
+        "humanBehaviorScore": 0.7567006757177838,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.6000012699002154,
+        "pathComplexity": 1,
+        "movementEntropy": 0.5765246528378741,
+        "typingEntropy": 0.5706919984807642,
+        "keyPressPattern": 0.7119341563786008,
+        "typingFluency": 0.7512820512820513,
+        "extractedAt": 1777453648834
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.15,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 0
+          },
+          "scorePercentage": 12,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 4.800000000000001,
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 1,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 71.34468584850264,
+      "mouseRandomness": 0.6000012699002154,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 252.2962962962963,
+      "movementConsistency": 0.10898795796032723,
+      "perfectTimingScore": 0.1111111111111111
+    },
+    {
+      "id": 1777453606582.7178,
+      "timestamp": "2026-04-29T09:06:46.582Z",
+      "email": "jsxnsdhudbewuhbx@gmail.com",
+      "botProbability": 15,
+      "status": "HUMAN",
+      "action": "ALLOW_LOGIN",
+      "responseTime": 6120,
+      "confidence": 85,
+      "features": {
+        "totalDistance": 1879.6542583965506,
+        "averageSpeed": 475.0694672299911,
+        "maxSpeed": 1141.7725011772025,
+        "speedVariance": 143730.14613678373,
+        "movementIrregularity": 0.8147598020188767,
+        "curvatureScore": 0.8147598020188767,
+        "accelerationPattern": 22960922.525131855,
+        "movementPauses": 4,
+        "averagePauseDuration": 1230.25,
+        "movementConsistency": 0.20197441647942738,
+        "directionChanges": 2,
+        "sharpTurns": 2,
+        "typingSpeed": 133.50785340314138,
+        "averageKeyDelay": 134.8235294117647,
+        "keyDelayVariance": 54259.26297577855,
+        "typingConsistency": 0,
+        "hesitationScore": 0.029411764705882353,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0.14705882352941177,
+        "typingRhythmRegularity": 0.14705882352941177,
+        "correctionRate": 0,
+        "typingSmoothness": 0,
+        "sessionDuration": 5580,
+        "activityDistribution": {
+          "mouseRatio": 0.1686746987951807,
+          "typingRatio": 0.8313253012048193
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.27734754920987703,
+        "humanBehaviorScore": 0.722652450790123,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.4817579424269092,
+        "pathComplexity": 1,
+        "movementEntropy": 0.5793831110642887,
+        "typingEntropy": 0.4024172712692846,
+        "keyPressPattern": 0.47766834014889376,
+        "typingFluency": 0.6532085561497327,
+        "extractedAt": 1777453606581
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_very_fast",
+              "name": "Very Fast Typing",
+              "description": "Typing speed exceeds normal human capabilities",
+              "weight": 0.2,
+              "severity": "high"
+            },
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.35,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 1
+          },
+          "scorePercentage": 27.999999999999996,
+          "riskLevel": "HIGH"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 11.2,
+          "triggeredRules": [
+            {
+              "id": "typing_very_fast",
+              "name": "Very Fast Typing",
+              "description": "Typing speed exceeds normal human capabilities",
+              "weight": 0.2,
+              "severity": "high"
+            },
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 2,
+          "riskLevel": "HIGH",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 133.50785340314138,
+      "mouseRandomness": 0.4817579424269092,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 134.8235294117647,
+      "movementConsistency": 0.20197441647942738,
+      "perfectTimingScore": 0.14705882352941177
+    },
+    {
+      "id": 1777453583443.5225,
+      "timestamp": "2026-04-29T09:06:23.443Z",
+      "email": "srisuryalb@gmail.com",
+      "botProbability": 5,
+      "status": "HUMAN",
+      "action": "ALLOW_LOGIN",
+      "responseTime": 8275,
+      "confidence": 85,
+      "features": {
+        "totalDistance": 2168.873333869563,
+        "averageSpeed": 404.9380180343782,
+        "maxSpeed": 1281.7034861425232,
+        "speedVariance": 122409.54786959184,
+        "movementIrregularity": 1.6092482332281182,
+        "curvatureScore": 1.6092482332281182,
+        "accelerationPattern": 21654192.646976184,
+        "movementPauses": 5,
+        "averagePauseDuration": 1331,
+        "movementConsistency": 0.13598935336492413,
+        "directionChanges": 7,
+        "sharpTurns": 7,
+        "typingSpeed": 68.44106463878327,
+        "averageKeyDelay": 210.4,
+        "keyDelayVariance": 41227.840000000004,
+        "typingConsistency": 0.034950576813969625,
+        "hesitationScore": 0.2,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0.2,
+        "typingRhythmRegularity": 0.2,
+        "correctionRate": 0,
+        "typingSmoothness": 0.034950576813969625,
+        "sessionDuration": 7488,
+        "activityDistribution": {
+          "mouseRatio": 0.6071428571428571,
+          "typingRatio": 0.39285714285714285
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.2190751766771882,
+        "humanBehaviorScore": 0.7809248233228118,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.6000011517043877,
+        "pathComplexity": 1,
+        "movementEntropy": 0.7602130207431887,
+        "typingEntropy": 0.5788940044841453,
+        "keyPressPattern": 0.784,
+        "typingFluency": 0.7610197692744121,
+        "extractedAt": 1777453583441
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.15,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 0
+          },
+          "scorePercentage": 12,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 4.800000000000001,
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 1,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 68.44106463878327,
+      "mouseRandomness": 0.6000011517043877,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 210.4,
+      "movementConsistency": 0.13598935336492413,
+      "perfectTimingScore": 0.2
+    },
+    {
+      "id": 1777453356618.2273,
+      "timestamp": "2026-04-29T09:02:36.618Z",
+      "email": "sri@gmail.com",
+      "botProbability": 33,
+      "status": "SUSPICIOUS",
+      "action": "STEP_UP_VERIFICATION",
+      "responseTime": 10973,
+      "confidence": 60,
+      "features": {
+        "totalDistance": 1921.3231714011831,
+        "averageSpeed": 369.2966053044937,
+        "maxSpeed": 1217.8214082679642,
+        "speedVariance": 163213.61363009017,
+        "movementIrregularity": 1.2495765078057983,
+        "curvatureScore": 1.2495765078057983,
+        "accelerationPattern": 26409241.384769037,
+        "movementPauses": 6,
+        "averagePauseDuration": 1672.1666666666667,
+        "movementConsistency": 0,
+        "directionChanges": 6,
+        "sharpTurns": 4,
+        "typingSpeed": 28.690071725179315,
+        "averageKeyDelay": 418.2631578947368,
+        "keyDelayVariance": 210041.03601108034,
+        "typingConsistency": 0,
+        "hesitationScore": 0.15789473684210525,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0.10526315789473684,
+        "typingRhythmRegularity": 0.10526315789473684,
+        "correctionRate": 0,
+        "typingSmoothness": 0,
+        "sessionDuration": 10882,
+        "activityDistribution": {
+          "mouseRatio": 0.3157894736842105,
+          "typingRatio": 0.6842105263157895
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.2171476123773149,
+        "humanBehaviorScore": 0.7828523876226852,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.6000016370933843,
+        "pathComplexity": 1,
+        "movementEntropy": 0.8770976627273002,
+        "typingEntropy": 0.4389833980148106,
+        "keyPressPattern": 0.7157894736842105,
+        "typingFluency": 0.8868421052631579,
+        "extractedAt": 1777453356618
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.15,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 0
+          },
+          "scorePercentage": 12,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 4.800000000000001,
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 1,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 28.690071725179315,
+      "mouseRandomness": 0.6000016370933843,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 418.2631578947368,
+      "movementConsistency": 0,
+      "perfectTimingScore": 0.10526315789473684
+    },
+    {
+      "id": 1777453341643.94,
+      "timestamp": "2026-04-29T09:02:21.643Z",
+      "email": "sri@gmail.com",
+      "botProbability": 47,
+      "status": "SUSPICIOUS",
+      "action": "STEP_UP_VERIFICATION",
+      "responseTime": 11450,
+      "confidence": 60,
+      "features": {
+        "totalDistance": 2509.78978675025,
+        "averageSpeed": 848.6875951660631,
+        "maxSpeed": 2540.5693593116234,
+        "speedVariance": 549462.4410801007,
+        "movementIrregularity": 1.7456742882166,
+        "curvatureScore": 1.7456742882166,
+        "accelerationPattern": 80739967.72152193,
+        "movementPauses": 5,
+        "averagePauseDuration": 2122.6,
+        "movementConsistency": 0.12658398428065598,
+        "directionChanges": 12,
+        "sharpTurns": 9,
+        "typingSpeed": 32.74002858256463,
+        "averageKeyDelay": 366.5238095238095,
+        "keyDelayVariance": 61432.63038548754,
+        "typingConsistency": 0.32376543776751976,
+        "hesitationScore": 0.19047619047619047,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0.23809523809523808,
+        "typingRhythmRegularity": 0.23809523809523808,
+        "correctionRate": 0,
+        "typingSmoothness": 0.32376543776751976,
+        "sessionDuration": 11614,
+        "activityDistribution": {
+          "mouseRatio": 0.3064516129032258,
+          "typingRatio": 0.6935483870967742
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.2206706664164352,
+        "humanBehaviorScore": 0.7793293335835648,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.5806424595584725,
+        "pathComplexity": 1,
+        "movementEntropy": 0.9017430009140989,
+        "typingEntropy": 0.4964574436734603,
+        "keyPressPattern": 0.7142857142857143,
+        "typingFluency": 0.7512081106072779,
+        "extractedAt": 1777453341642
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.15,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 0
+          },
+          "scorePercentage": 12,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 4.800000000000001,
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 1,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 32.74002858256463,
+      "mouseRandomness": 0.5806424595584725,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 366.5238095238095,
+      "movementConsistency": 0.12658398428065598,
+      "perfectTimingScore": 0.23809523809523808
+    },
+    {
+      "id": 1777453325945.7834,
+      "timestamp": "2026-04-29T09:02:05.945Z",
+      "email": "dskcnwdijcbweiufbwe@gmail.com",
+      "botProbability": 42,
+      "status": "SUSPICIOUS",
+      "action": "STEP_UP_VERIFICATION",
+      "responseTime": 42748,
+      "confidence": 60,
+      "features": {
+        "totalDistance": 3625.8778344248,
+        "averageSpeed": 502.092482117643,
+        "maxSpeed": 1212.2999636286636,
+        "speedVariance": 117694.16042533239,
+        "movementIrregularity": 1.8077461019116832,
+        "curvatureScore": 1.8077461019116832,
+        "accelerationPattern": 19066662.566037904,
+        "movementPauses": 9,
+        "averagePauseDuration": 4337.666666666667,
+        "movementConsistency": 0.31672781922442583,
+        "directionChanges": 33,
+        "sharpTurns": 17,
+        "typingSpeed": 39.671607251088204,
+        "averageKeyDelay": 241.98666666666668,
+        "keyDelayVariance": 736092.2931555554,
+        "typingConsistency": 0,
+        "hesitationScore": 0.08,
+        "backspaceFrequency": 0.5231788079470199,
+        "perfectTimingScore": 0.09333333333333334,
+        "typingRhythmRegularity": 0.09333333333333334,
+        "correctionRate": 0.5231788079470199,
+        "typingSmoothness": 0,
+        "sessionDuration": 42603,
+        "activityDistribution": {
+          "mouseRatio": 0.17725752508361203,
+          "typingRatio": 0.822742474916388
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.20184174201008956,
+        "humanBehaviorScore": 0.7981582579899105,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.5121438195908995,
+        "pathComplexity": 1,
+        "movementEntropy": 0.9751853970352439,
+        "typingEntropy": 0.07727128116476538,
+        "keyPressPattern": 0.4532800000000002,
+        "typingFluency": 0.743489932885906,
+        "extractedAt": 1777453325945
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 0,
+          "triggeredRules": [],
+          "totalRules": 0,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 39.671607251088204,
+      "mouseRandomness": 0.5121438195908995,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0.5231788079470199,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 241.98666666666668,
+      "movementConsistency": 0.31672781922442583,
+      "perfectTimingScore": 0.09333333333333334
+    },
+    {
+      "id": 1777453278288.1846,
+      "timestamp": "2026-04-29T09:01:18.288Z",
+      "email": "sxhhsqbduq@gmail.com",
+      "botProbability": 34,
+      "status": "SUSPICIOUS",
+      "action": "STEP_UP_VERIFICATION",
+      "responseTime": 7229,
+      "confidence": 60,
+      "features": {
+        "totalDistance": 2733.164785397113,
+        "averageSpeed": 781.9788701294431,
+        "maxSpeed": 2705.0018756726013,
+        "speedVariance": 698615.4117981753,
+        "movementIrregularity": 1.7020157704185686,
+        "curvatureScore": 1.7020157704185686,
+        "accelerationPattern": 77623507.97276586,
+        "movementPauses": 8,
+        "averagePauseDuration": 769.5,
+        "movementConsistency": 0,
+        "directionChanges": 12,
+        "sharpTurns": 12,
+        "typingSpeed": 97.59876065065839,
+        "averageKeyDelay": 184.42857142857142,
+        "keyDelayVariance": 76095.45918367349,
+        "typingConsistency": 0,
+        "hesitationScore": 0.07142857142857142,
+        "backspaceFrequency": 0,
+        "perfectTimingScore": 0.21428571428571427,
+        "typingRhythmRegularity": 0.21428571428571427,
+        "correctionRate": 0,
+        "typingSmoothness": 0,
+        "sessionDuration": 7155,
+        "activityDistribution": {
+          "mouseRatio": 0.27848101265822783,
+          "typingRatio": 0.7215189873417721
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.21551270867242886,
+        "humanBehaviorScore": 0.7844872913275711,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.6000032131560703,
+        "pathComplexity": 1,
+        "movementEntropy": 0.8114166730093686,
+        "typingEntropy": 0.5266184742169717,
+        "keyPressPattern": 0.5585277387755102,
+        "typingFluency": 0.7071428571428571,
+        "extractedAt": 1777453278288
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalScore": 0.15,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 1,
+            "high": 0
+          },
+          "scorePercentage": 12,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 4.800000000000001,
+          "triggeredRules": [
+            {
+              "id": "typing_no_backspace",
+              "name": "No Backspace Usage",
+              "description": "No corrections made during typing",
+              "weight": 0.15,
+              "severity": "medium"
+            }
+          ],
+          "totalRules": 1,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 97.59876065065839,
+      "mouseRandomness": 0.6000032131560703,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 184.42857142857142,
+      "movementConsistency": 0,
+      "perfectTimingScore": 0.21428571428571427
+    },
+    {
+      "id": 1777453236850.2788,
+      "timestamp": "2026-04-29T09:00:36.850Z",
+      "email": "chwydeb@gmail.com",
+      "botProbability": 44,
+      "status": "SUSPICIOUS",
+      "action": "STEP_UP_VERIFICATION",
+      "responseTime": 8274,
+      "confidence": 60,
+      "features": {
+        "totalDistance": 1411.2392069833581,
+        "averageSpeed": 249.2898530597614,
+        "maxSpeed": 590.8530041079147,
+        "speedVariance": 40193.11301327558,
+        "movementIrregularity": 1.2726421920022595,
+        "curvatureScore": 1.2726421920022595,
+        "accelerationPattern": 7057699.505253545,
+        "movementPauses": 5,
+        "averagePauseDuration": 1540.6,
+        "movementConsistency": 0.19578675675161572,
+        "directionChanges": 6,
+        "sharpTurns": 4,
+        "typingSpeed": 66.65638018824255,
+        "averageKeyDelay": 259.24,
+        "keyDelayVariance": 168536.2624,
+        "typingConsistency": 0,
+        "hesitationScore": 0.12,
+        "backspaceFrequency": 0.07692307692307693,
+        "perfectTimingScore": 0.16,
+        "typingRhythmRegularity": 0.16,
+        "correctionRate": 0.07692307692307693,
+        "typingSmoothness": 0,
+        "sessionDuration": 8136,
+        "activityDistribution": {
+          "mouseRatio": 0.19047619047619047,
+          "typingRatio": 0.8095238095238095
+        },
+        "mouseKeyboardCoordination": 0.5,
+        "interactionNaturalness": 0.7,
+        "roboticPatternScore": 0.23673578079977403,
+        "humanBehaviorScore": 0.7632642192002259,
+        "loginHour": 14,
+        "isUnusualTime": false,
+        "timeRiskScore": 0,
+        "mouseRandomness": 0.5693766851443992,
+        "pathComplexity": 1,
+        "movementEntropy": 0.7407305251688926,
+        "typingEntropy": 0.4348964427032304,
+        "keyPressPattern": 0.41200000000000003,
+        "typingFluency": 0.7675000000000001,
+        "extractedAt": 1777453236849
+      },
+      "ruleResults": {
+        "mouseMovement": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "typingSpeed": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1.25,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "behavioralPattern": {
+          "triggeredRules": [],
+          "totalScore": 0,
+          "maxScore": 1,
+          "severity": {
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "scorePercentage": 0,
+          "riskLevel": "MINIMAL"
+        },
+        "overall": {
+          "suspiciousScore": 0,
+          "triggeredRules": [],
+          "totalRules": 0,
+          "riskLevel": "MINIMAL",
+          "recommendations": [
+            {
+              "action": "ALLOW",
+              "reason": "Human behavior detected",
+              "priority": "LOW"
+            }
+          ]
+        }
+      },
+      "typingSpeed": 66.65638018824255,
+      "mouseRandomness": 0.5693766851443992,
+      "pathComplexity": 1,
+      "backspaceFrequency": 0.07692307692307693,
+      "timeRiskScore": 0,
+      "loginHour": 14,
+      "averageKeyDelay": 259.24,
+      "movementConsistency": 0.19578675675161572,
+      "perfectTimingScore": 0.16
+    }
+  ],
+  "backupTime": "2026-04-30T03:18:56.043Z",
+  "totalAttempts": 10
+}
